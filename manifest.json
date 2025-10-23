@@ -1,0 +1,16 @@
+{
+  "short_name": "Community App",
+  "name": "Hyperlocal Community App",
+  "description": "Your local community bulletin, directory, and emergency hub.",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/images/branding/product/1x/google_g_co_64dp.png",
+      "type": "image/png",
+      "sizes": "64x64"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#22c55e",
+  "background_color": "#f4f4f5"
+}

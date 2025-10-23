@@ -1,0 +1,42 @@
+import * as React from 'react';
+import { Shield, HeartPulse, Wrench, Construction, Utensils, Car, School, Building, Lightbulb, Users, User as UserIcon, Building2, Rocket, Briefcase, Sprout, Gavel, BookUser, Baby, HelpCircle, ShieldAlert, CloudHail, Contact, Info, Tag, Search as SearchIcon, Calendar, AlertTriangle, Megaphone, MoreHorizontal, Handshake, BookOpen, Store, FileText, Landmark, Trash2 } from 'lucide-react';
+
+// A centralized map for converting icon names (strings) to React components.
+// This ensures consistency across the app, especially in the directory and search results.
+export const iconMap: { [key: string]: React.ElementType } = {
+    Shield,
+    HeartPulse,
+    Wrench,
+    Construction,
+    Utensils,
+    Car,
+    School,
+    Building,
+    Lightbulb,
+    Users,
+    UserIcon,
+    Building2,
+    Rocket,
+    Briefcase,
+    Sprout,
+    Gavel,
+    BookUser,
+    Baby,
+    HelpCircle,
+    ShieldAlert,
+    CloudHail,
+    Contact,
+    Info,
+    Tag,
+    SearchIcon,
+    Calendar,
+    AlertTriangle,
+    Megaphone,
+    MoreHorizontal,
+    Handshake,
+    BookOpen,
+    Store,
+    FileText,
+    Landmark,
+    Trash2,
+};

@@ -1,0 +1,3 @@
+[submodule "reference/prototype"]
+	path = reference/prototype
+	url = https://github.com/testingpurpose4016/clean-mvp-prototype.git
